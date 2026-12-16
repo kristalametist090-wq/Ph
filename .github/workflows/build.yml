@@ -7,7 +7,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    : env:
+    :env:
            ANDROID_HOME: /usr/local/lib/android/sdk
   steps:
       - uses: actions/checkout@v4
